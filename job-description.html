@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Description - ResumeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h2>ResumeFit</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="resume.html">My Resume</a></li>
+            <li><a href="job-description.html">Job Description</a></li>
+            <li><a href="analysis.html">Resume Analysis</a></li>
+            <li><a href="suggestions.html">Skill Suggestion</a></li>
+            <li><a href="job-discovery.html">Job Discovery</a></li>
+            <li><a href="history.html">Analysis History</a></li>
+        </ul>
+    </nav>
+    <main>
+        <header>
+            <h1>Job Description</h1>
+            <p>Add and manage job descriptions.</p>
+        </header>
+        <section>
+            <h2>Add Job Details</h2>
+            <form id="jobForm">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" required>            <label for="role">Job Role</label>
+            <input type="text" id="role" required>
+
+            <label for="location">Location</label>
+            <input type="text" id="location" required>
+
+            <label for="type">Job Type</label>
+            <select id="type" required>
+                <option value="">Select Job Type</option>
+                <option value="Full Time">Full Time</option>
+                <option value="Part Time">Part Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Remote">Remote</option>
+            </select>
+
+            <label for="skills">Required Skills</label>
+            <textarea id="skills" rows="3" placeholder="Enter skills separated by commas" required></textarea>
+
+            <label for="description">Job Description</label>
+            <textarea id="description" rows="5" required></textarea>
+
+            <button type="submit">Save Job</button>
+        </form>
+    </section>
+    <section>
+        <h2>Saved Job Descriptions</h2>
+        <div id="jobList" class="jobList">
+            <p>No saved jobs available.</p>
+        </div>
+    </section>
+    <div class="page">
+        <a href="resume.html" class="button">Previous</a>
+        <a href="analysis.html" class="button">Next</a>
+    </div>
+</main>
+<script src="js/jobs.js"></script>
+
+</body>
+</html>

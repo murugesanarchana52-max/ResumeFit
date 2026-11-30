@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h2>ResumeFit</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="resume.html">My Resume</a></li>
+            <li><a href="job-description.html">Job Description</a></li>
+            <li><a href="analysis.html">Resume Analysis</a></li>
+            <li><a href="suggestions.html">Skill Suggestion</a></li>
+            <li><a href="job-discovery.html">Job Discovery</a></li>
+            <li><a href="history.html">Analysis History</a></li>
+        </ul>
+    </nav>
+    <main>
+        <header>
+            <h1>Resume Information</h1>
+            <p>Enter your personal and professional details.</p>
+        </header>
+        <section>
+            <h2>Personal Information</h2>
+            <form id="form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" pattern="[A-Za-z ]+" title="Please Enter Alphabets Only" required>            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}" maxlength="10" title="Please Enter Numbers Only">
+
+            <label for="objective">Career Objective</label>
+            <textarea id="objective" rows="4" required></textarea>
+
+            <label for="skills">Skills</label>
+            <textarea id="skills" rows="3" placeholder="Enter skills separated by commas" required></textarea>
+
+            <label for="education">Education</label>
+            <textarea id="education" rows="3" required></textarea>
+
+            <label for="projects">Projects</label>
+            <textarea id="projects" rows="3"></textarea>
+
+            <label for="internship">Internship</label>
+            <textarea id="internship" rows="3"></textarea>
+
+            <button type="submit">Save Resume</button>
+        </form>
+        <div id="preview" class="preview">
+            <h2>Resume Preview</h2>
+            <div id="data" class="data">
+                <p>Save your resume information to view the preview.</p>
+            </div>
+        </div>
+    </section>
+    <div class="page">
+        <a href="index.html" class="button">Previous</a>
+        <a href="job-description.html" class="button">Next</a>
+    </div>
+</main>
+<script src="js/resume.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Discovery - ResumeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h2>ResumeFit</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="resume.html">My Resume</a></li>
+            <li><a href="job-description.html">Job Description</a></li>
+            <li><a href="analysis.html">Resume Analysis</a></li>
+            <li><a href="suggestions.html">Skill Suggestions</a></li>
+            <li><a href="job-discovery.html">Job Discovery</a></li>
+            <li><a href="history.html">Analysis History</a></li>
+        </ul>
+    </nav>
+    <main>
+        <header>
+            <h1>Job Discovery</h1>
+            <p>Find available job opportunities.</p>
+        </header>
+        <section>
+            <h2>Search Jobs</h2>
+            <form id="searchForm">
+                <label for="searchInput">Enter Job Role</label>
+                <input type="text" id="searchInput" placeholder="Example: Python Developer">
+                <button type="submit">Search</button>
+            </form>
+            <button type="button" id="loadJobs">Load Jobs</button>
+        </section>
+        <section>
+            <p id="loadingMessage"></p>
+            <div id="jobResults">
+                <p>Search for jobs to see available opportunities.</p>
+            </div>
+        </section>
+        <div class="page">
+            <a href="suggestions.html" class="button">Previous</a>
+            <a href="history.html" class="button">Next</a>
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+</body>
+</html>

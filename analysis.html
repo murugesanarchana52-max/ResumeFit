@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analysis - ResumeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h2>ResumeFit</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="resume.html">My Resume</a></li>
+            <li><a href="job-description.html">Job Description</a></li>
+            <li><a href="analysis.html">Resume Analysis</a></li>
+            <li><a href="suggestions.html">Skill Suggestion</a></li>
+            <li><a href="job-discovery.html">Job Discovery</a></li>
+            <li><a href="history.html">Analysis History</a></li>
+        </ul>
+    </nav>
+    <main>
+        <header>
+            <h1>Resume Analysis</h1>
+            <p>Compare your resume skills with job requirements.</p>
+        </header>
+        <section>
+            <h2>Select Job Description</h2>
+            <form id="form">
+                <label for="job">Select Job Role</label>
+                <select id="job" required>
+                    <option value="">Select a Job</option>
+                </select>
+                <button type="submit">Analyze Resume</button>
+            </form>
+        </section>
+        <section id="result">
+            <h2>Analysis Result</h2>
+            <p id="match">Match Percentage: 0%</p>
+            <h3>Matching Skills</h3>
+            <div id="matching"></div>
+            <h3>Missing Skills</h3>
+            <div id="missing"></div>
+            <h3>Additional Skills</h3>
+            <div id="additional"></div>
+        </section>
+        <div class="page">
+            <a href="job-description.html" class="button">Previous</a>
+            <a href="suggestions.html" class="button">Next</a>
+        </div>
+    </main>
+    <script src="js/analysis.js"></script>
+</body>
+</html>

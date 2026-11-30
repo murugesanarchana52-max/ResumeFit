@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis History - ResumeFit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <h2>ResumeFit</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="resume.html">My Resume</a></li>
+            <li><a href="job-description.html">Job Description</a></li>
+            <li><a href="analysis.html">Resume Analysis</a></li>
+            <li><a href="suggestions.html">Skill Suggestions</a></li>
+            <li><a href="job-discovery.html">Job Discovery</a></li>
+            <li><a href="history.html">Analysis History</a></li>
+        </ul>
+    </nav>
+    <main>
+        <header>
+            <h1>Analysis History</h1>
+            <p>View your previous resume analysis results.</p>
+        </header>
+        <section>
+            <h2>Search Analysis</h2>
+            <input type="text" id="search" placeholder="Search by job role or company">
+        </section>
+        <section>
+            <h2>Filter and Sort</h2>
+            <label for="match">Filter by Match Percentage:</label>
+            <select id="match">
+                <option value="all">All</option>
+                <option value="high">Above 70%</option>
+                <option value="medium">40% - 70%</option>
+                <option value="low">Below 40%</option>
+            </select>
+            <label for="role">Filter by Job Role:</label>
+            <select id="role">
+                <option value="all">All Roles</option>
+            </select>
+            <label for="sort">Sort By:</label>
+            <select id="sort">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="highest">Highest Match</option>
+                <option value="lowest">Lowest Match</option>
+            </select>
+        </section>
+        <section>
+            <h2>Previous Analyses</h2>
+            <div id="list"></div>
+        </section>
+        <div class="page">
+            <a href="job-discovery.html" class="button">Previous</a>
+            <a href="index.html" class="button">Dashboard</a>
+        </div>
+    </main>
+    <script src="js/history.js"></script>
+</body>
+</html>
